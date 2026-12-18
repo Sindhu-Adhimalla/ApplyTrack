@@ -1,0 +1,15 @@
+{
+  "name": "job-application-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN stack Job Application Portal for tracking job applications with JWT authentication and status analytics.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "test:server": "npm test --prefix server",
+    "test:client": "npm test --prefix client",
+    "test": "npm test --prefix server && npm test --prefix client"
+  }
+}
