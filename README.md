@@ -61,6 +61,9 @@ During a job or internship search, tracking applications across spreadsheets or 
 - **Testing:** Node.js built-in test runner (`node --test`), Supertest, Vitest, React Testing Library, jsdom
 
 ---
+## Application Architecture
+<img width="402" height="600" alt="image" src="https://github.com/user-attachments/assets/27f529d5-9a22-4896-b639-9e68504bd735" />
+
 
 ## Project Folder Structure
 
@@ -283,16 +286,45 @@ All routes require `Authorization: Bearer <token>`.
 
 ## Application Screenshots
 
-> Placeholders below — add screenshots from your local running instance before final submission:
+## Application Screenshots
 
-- **Login & Registration:** `![Login Page](docs/screenshots/login.png)` *(placeholder)*
-- **Dashboard & Follow-Up Reminders:** `![Dashboard](docs/screenshots/dashboard.png)` *(placeholder)*
-- **Kanban Application Board:** `![Kanban Board](docs/screenshots/kanban.png)` *(placeholder)*
-- **Application Analytics:** `![Analytics](docs/screenshots/analytics.png)` *(placeholder)*
-- **Interview Prep & Resume Manager:** `![Interview Prep](docs/screenshots/interview-prep.png)` *(placeholder)*
+### 1. Login & Registration
+
+| Login Page | Registration Page |
+|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/103e4525-2287-4af9-b708-e264939e64ee" width="100%" alt="Login Page" /> | <img src="https://github.com/user-attachments/assets/d51cf2cf-48a1-45fa-b3cc-1009fca9e8d1" width="100%" alt="Registration Page" /> |
+
+### 2. Dashboard & Follow-Up Reminders
+
+<img src="https://github.com/user-attachments/assets/af210c2a-28f0-443e-afbd-92577c473913" width="100%" alt="Dashboard and Follow-Up Reminders" />
+
+### 3. Kanban Application Board
+
+<img src="https://github.com/user-attachments/assets/3aab8793-0bfe-42d6-8735-1cbc23dca43d" width="100%" alt="Kanban Application Board" />
+
+### 4. Application Analytics
+
+<img src="https://github.com/user-attachments/assets/a5414617-aea0-4a75-b519-b66eb6e33e41" width="100%" alt="Application Analytics" />
+
+### 5. Interview Preparation & Resume Manager
+
+<img src="https://github.com/user-attachments/assets/824b21ae-46bc-4907-8291-e50f0257bfd1" width="100%" alt="Interview Preparation and Resume Manager" />
+
 
 ---
+## Testing and Known Limitations
 
+### Testing
+- Backend API integration tests using Supertest.
+- Frontend component tests using Vitest and React Testing Library.
+- Authentication and application workflow validation.
+- Input validation and error-handling checks.
+
+### Known Limitations
+- Follow-up reminders are currently in-app only.
+- Resume files use local server storage.
+- Rate limiting uses an in-memory store.
+- Large application histories may require server-side pagination.
 ## Security Considerations
 
 - **Password Hashing:** User passwords are never returned in API responses (`select: false`) and are hashed with `bcryptjs` before saving to MongoDB.
@@ -303,6 +335,42 @@ All routes require `Authorization: Bearer <token>`.
 - **User Data Isolation:** Every database query and file download verifies `user: req.user._id`.
 
 ---
+## Code0 Development Experience
+
+Code0 was used as an AI-assisted development and code review tool during the development of ApplyTrack. It helped analyze the project structure, review implementation details, identify potential inconsistencies, and suggest improvements.
+
+### Development Activities Performed Using Code0
+
+**1. Project Structure Analysis**
+- Used Code0 to inspect the project workspace and understand the frontend and backend organization.
+- Reviewed the relationship between React components, Express routes, controllers, and database models.
+- Used its analysis to understand the overall application structure.
+
+**2. Authentication and Validation Review**
+- Reviewed the user registration and login implementation.
+- Examined password hashing, JWT authentication, and frontend/backend validation consistency.
+- Identified a password length validation mismatch between the frontend and backend.
+
+**3. API Configuration Review**
+- Used Code0 to inspect the frontend API client configuration.
+- Identified the hardcoded localhost API URL as a potential deployment and configuration issue.
+- Reviewed the suggestion to use environment variables for API configuration.
+
+**4. Code Quality and Error Handling Review**
+- Used Code0 to analyze implementation patterns and identify potential improvements.
+- Reviewed validation logic, error handling, and maintainability considerations.
+- Considered its suggestions while refining the application.
+
+**5. Code Review and Improvement Suggestions**
+- Used Code0 to review existing code and understand possible improvements.
+- Examined the recommendations and determined which changes were appropriate for the project.
+- Used the review process to improve code consistency and development practices.
+
+### Overall Experience
+
+Using Code0 provided an additional perspective during development. It helped identify inconsistencies, understand existing code, and review implementation decisions. It was particularly useful for examining authentication validation and API configuration.
+
+Code0 was used as an assistant for code analysis and improvement suggestions, while implementation decisions and verification remained part of the development process.
 
 ## Future Improvements
 
